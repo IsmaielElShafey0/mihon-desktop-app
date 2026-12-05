@@ -22,7 +22,7 @@
     <AssemblyTitle>Mihon Desktop App</AssemblyTitle>
     <Description>Runs the official Mihon Android app on Windows and keeps it up to date.</Description>
     <Company>Mihon Desktop App (unofficial)</Company>
-    <Copyright>Apache License 2.0</Copyright>
+    <Copyright>Copyright © 2026 Ismaiel ElShafey</Copyright>
 
     <!-- The GitHub repository that publishes this launcher (CI passes its own). -->
     <LauncherRepository Condition="'$(LauncherRepository)' == ''">IsmaielElShafey0/mihon</LauncherRepository>

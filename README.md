@@ -173,6 +173,11 @@ full-screen parts: each one slides up over the last as you scroll. The character
 art from SPY×FAMILY, Jujutsu Kaisen and Solo Leveling and belong to their rights holders. `docs/og.png` is the top of
 the page as a 1200×630 screenshot for link previews.
 
+## License
+
+Free for personal and other non-commercial use under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). You may not sell it or use it for any commercial purpose.
+
+
 ## Not an official Mihon app
 
 Mihon Desktop App is an independent project. The Mihon Open Source Project doesn't make, endorse or support it,
